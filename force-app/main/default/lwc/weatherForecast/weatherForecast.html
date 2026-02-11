@@ -1,0 +1,38 @@
+<template>
+    <!-- 5 Day Forecast -->
+    <div class="forecast-container">
+        <div class="forecast-title">
+            <span>5-Day Forecast</span>
+        </div>
+       <template if:true={hasForecast}>
+        <div class="forecast-cards">
+            <template for:each={formattedForecast} for:item="day">
+                <div key={day.Dailydate} class={day.cardClass}>
+                    <span class="day">{day.dayName}</span>
+                    <span class="date">{day.Dailydate}</span>
+        
+                    <lightning-icon icon-name="utility:cloudy" size="small">
+                    </lightning-icon>
+        
+                    <h3>Temp:{day.maxTemp}°C</h3>
+        
+                    <span class="condition">
+                        {day.condition}
+                    </span>
+                    <div class="forecast-footer">
+                        <lightning-icon icon-name="utility:water" size="x-small">
+                        </lightning-icon>
+                        <span>Humidity: {day.humidity}%</span>
+                    </div>
+        
+                </div>
+            </template>
+        </div>
+       </template>
+       <template if:false={hasForecast}>
+        <div class="no-forecast">
+            <h3>No forecast data available.please select advanced to display forecast</h3>
+        </div>
+       </template>
+    </div>
+</template>

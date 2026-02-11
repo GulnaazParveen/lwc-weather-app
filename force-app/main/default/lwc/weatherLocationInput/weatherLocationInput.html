@@ -1,0 +1,33 @@
+<template>
+    <div class="location-container">
+        <div class="location-contents">
+            <div class="content">
+                <lightning-icon icon-name="utility:checkin" size="small"></lightning-icon>
+                <span class="location">location</span>
+                <span class="line"></span>
+            </div>
+
+            <div class="items">
+                <div class="item">
+                    <label class="item-lebel">Lat</label>
+                    <input type="text" class="lat" oninput={handleLat}>
+
+                    <label class="item-lebel">Lon</label>
+                    <input type="text" class="lon" oninput={handleLon}>
+                </div>
+
+                <div class="btn-container">
+                    <button class="btn active">
+                        <lightning-icon icon-name="utility:checkin" size="small"></lightning-icon>
+                        <span>use current location</span>
+                    </button>
+
+                    <button class="btn" onclick={handleGetWeather} disabled={disableButton}>
+                        <lightning-icon icon-name="utility:search" size="small"></lightning-icon>
+                        <span>get weather</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</template>

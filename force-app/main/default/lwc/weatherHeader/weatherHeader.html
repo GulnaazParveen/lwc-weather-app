@@ -1,0 +1,27 @@
+<template>
+    <div class="header-container">
+        <div class="header-contents">
+            <div class="header-left">
+                <lightning-icon icon-name="utility:clouds" size="small"></lightning-icon>
+                <span class="header-title">Weather App</span>
+            </div>
+
+            <div class="search-contents">
+                <lightning-icon icon-name="utility:search" size="small"></lightning-icon>
+                <input class="search-input" type="text" onchange={handleChangeEvent} />
+            </div>
+            <div class="toggle-btns">
+                <button class="btn active" data-mode="simple" onclick={handleMode}>
+                    simple mode
+                </button>
+                <button class="btn" data-mode="advanced" onclick={handleMode}>
+                    advanced mode
+                </button>
+            </div>
+
+            <div class="degree">
+                <span>°C</span>
+            </div>
+        </div>
+    </div>
+</template>

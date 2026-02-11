@@ -1,0 +1,47 @@
+<template>
+    <template if:true={weather}>
+        <div class="current-card-container" style={currentWeatherBg}>
+            <div class="contents">
+                <div class="items">
+                    <lightning-icon icon-name="utility:checkin" size="small"></lightning-icon>
+                    <span class="detected-location">Detected location</span>
+                    <strong class="location-name">
+                        {weather.location}
+                    </strong>
+                </div>
+
+                <div class="temprature">
+                    <h1>{weather.temperature}°C</h1>
+                </div>
+
+                <div class="details">
+                    <div class="detail-item">
+                        <lightning-icon icon-name="utility:smoke" size="x-small"></lightning-icon>
+                        <span class="detail-item-title">
+                            {weather.condition}
+                        </span>
+                    </div>
+
+                    <div class="detail-item">
+                        <lightning-icon icon-name="utility:water" size="x-small"></lightning-icon>
+                        <span class="detail-item-title">
+                            {weather.humidity}%
+                        </span>
+                    </div>
+
+                    <div class="detail-item">
+                        <lightning-icon icon-name="utility:refresh" size="x-small"></lightning-icon>
+                        <span class="detail-item-title">
+                            {weather.windSpeed} m/s
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </template>
+    <template if:false={weather}>
+        <div class="no-data-container">
+          <h2>No weather data available. Please search for a location.</h2>
+        </div>
+    </template>
+</template>

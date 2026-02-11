@@ -1,0 +1,22 @@
+<template>
+    <div class="parent-container" style={appBackgroundStyle}>
+        <div class="contents">
+            <c-weather-header onsearch={handleSearch} onmodechange={handleModeChange}>
+            </c-weather-header>
+
+            <div class="inner-card">
+                <c-weather-location-input onsearch={handleSearch}>
+                </c-weather-location-input>
+
+                <c-weather-current-card weather={currentWeather}>
+                </c-weather-current-card>
+
+                <c-weather-forecast forecast={forecast}>
+                </c-weather-forecast>
+
+                <c-weather-recent-searches>
+                </c-weather-recent-searches>
+            </div>
+        </div>
+    </div>
+</template>

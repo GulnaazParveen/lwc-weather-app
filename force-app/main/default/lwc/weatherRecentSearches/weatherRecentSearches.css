@@ -1,0 +1,29 @@
+.recent-container {
+    margin-top: 16px;
+    padding: 10px 14px;
+    background: rgba(255, 255, 255, 0.25);
+    border-radius: 16px;
+    backdrop-filter: blur(12px);
+}
+
+.recent-title {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.recent-items {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.recent-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255, 255, 255, 0.35);
+    padding: 6px 10px;
+    border-radius: 12px;
+    font-size: 13px;
+}
